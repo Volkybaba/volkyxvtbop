@@ -1,0 +1,19 @@
+Put your X-Wing vs. TIE Fighter + Balance of Power game files HERE
+====================================================================
+
+Put your own X-Wing vs. TIE Fighter data WITH the Balance of Power
+expansion in this folder:
+- 1997 base game + Balance of Power
+
+The following must be DIRECTLY inside this folder:
+  BalanceOfPower/   (the expansion data: missions, frontres, MUSIC, SFX)
+  MUSIC/            (OGG Vorbis, STEREO 44100 Hz, TrackNN.ogg)
+  SFX/
+
+The launcher points the engine at this folder (--game-data) and
+sets up the pilot, fronttxt fix and CAMPAIGN folder on first run.
+Game data is NOT included in this port - you must supply your own
+legally owned copy. This file is only a placeholder; you may delete it.
+
+Note: the base game WITHOUT the expansion is a SEPARATE port
+(volkyxwtf). Do not put base-game-only data here.
